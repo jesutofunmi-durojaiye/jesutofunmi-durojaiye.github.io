@@ -45,6 +45,5 @@ Public project materials contain aggregate results only. Raw patient-level files
 
  Dashboard preview
 
-Add a sanitized dashboard screenshot to this repository and update the image path below if its filename or folder differs.
-
-![Healthcare operations dashboard](Week3_Dashboard_Overview.png)
+Add a sanitized dashboard screenshot to this repository and update the image path below if its filename or folder differs
+![Healthcare operations dashboard](WEEK%203%20DASHBOARD.png)
