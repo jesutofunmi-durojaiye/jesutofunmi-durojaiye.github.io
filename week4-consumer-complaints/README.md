@@ -56,4 +56,4 @@ Use aggregate figures in public materials. Do not publish row-level complaint re
 - `Week4_KPI_Definitions.docx`
 - `Week4_Insights_and_Recommendations.docx`
 - `Week4_Complaint_Analysis.sql`
-- The Power BI `.pbix` file is maintained separately in the project folder.
+- - [Executive Complaint Overview screenshot](<./COMPLAINT OVERVIEW.png>)
